@@ -155,5 +155,8 @@
 				"https://github.com/refined-github/refined-github/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc"
 			]
 		}
+	},
+	"allowScripts": {
+		"dprint@0.64.3": true
 	}
 }

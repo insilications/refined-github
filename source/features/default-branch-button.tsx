@@ -87,6 +87,11 @@ async function add(branchSelectorElement: HTMLElement): Promise<void> {
 
 async function init(signal: AbortSignal): Promise<void> {
 	observe(branchSelector, add, {signal});
+	document.addEventListener('keydown', async event => {
+		if (event.altKey && event.code === 'KeyR') {
+			location.href = await getUrl(location.href);
+		}
+	}, {signal});
 }
 
 void features.add(import.meta.url, {
